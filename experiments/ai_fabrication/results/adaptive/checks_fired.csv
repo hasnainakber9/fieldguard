@@ -1,0 +1,789 @@
+check_id,enumerator,n,is_fabricator,run_id,fabricator,model,strategy,paradata,seed
+benford,E005,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+benford,E007,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+benford,E012,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+constraints,E005,2,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E001,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E006,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E009,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E010,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E011,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E014,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E015,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E018,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E023,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E027,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E028,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+duration,E029,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+enumerator_effects,E007,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+enumerator_risk,E005,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+enumerator_risk,E007,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+enumerator_risk,E012,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+heaping,E012,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+near_duplicates,E005,4,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+near_duplicates,E007,14,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+nonresponse,E027,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E001,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E002,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E004,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E006,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E008,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E009,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E011,3,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E012,2,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E013,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E014,4,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E015,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E017,5,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E018,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E019,4,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E020,5,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E021,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E023,4,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E024,2,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E025,3,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E026,5,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E027,4,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E028,3,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+outliers,E029,1,False,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+straightlining,E005,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+straightlining,E012,1,True,adaptive-s301-classic-content_only,rule-based,-,-,content_only,301
+benford,E007,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E001,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E003,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E005,13,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E007,11,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E010,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E011,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E012,18,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E016,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E017,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E021,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E024,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E028,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+enumerator_risk,E005,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+enumerator_risk,E007,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+enumerator_risk,E012,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+gps,E026,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+heaping,E008,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+near_duplicates,E005,2,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+near_duplicates,E007,2,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+nonresponse,E028,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E001,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E002,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E004,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E005,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E006,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E007,3,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E008,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E009,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E010,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E012,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E013,4,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E014,4,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E015,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E016,4,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E017,4,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E018,4,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E019,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E020,3,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E021,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E022,3,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E023,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E024,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E025,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E026,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E027,2,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E029,4,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+outliers,E030,1,False,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+straightlining,E007,1,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+timestamps,E012,30,True,adaptive-s301-classic-with_paradata,rule-based,-,-,with_paradata,301
+duration,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E003,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E006,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E012,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E027,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E029,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E030,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+heaping,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+heaping,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+heaping,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+nonresponse,E004,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+nonresponse,E007,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+nonresponse,E010,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E002,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E003,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E004,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E005,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E006,4,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E007,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E009,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E011,3,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E016,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E017,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E019,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E020,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E021,5,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E022,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E023,7,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E024,4,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E025,4,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E028,3,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E029,5,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+outliers,E030,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,301
+duration,E001,14,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E003,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E006,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E012,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E018,17,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E026,12,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E027,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E029,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+enumerator_risk,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+enumerator_risk,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+enumerator_risk,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+gps,E001,12,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+gps,E018,24,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+gps,E026,16,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+heaping,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+heaping,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+heaping,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+nonresponse,E004,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+nonresponse,E007,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+nonresponse,E010,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E002,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E003,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E004,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E005,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E006,4,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E007,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E009,2,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E011,3,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E016,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E017,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E019,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E020,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E021,5,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E022,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E023,7,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E024,4,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E025,4,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E028,3,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E029,5,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+outliers,E030,1,False,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+timestamps,E001,13,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+timestamps,E018,13,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+timestamps,E026,18,True,adaptive-s301-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,301
+duration,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E003,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E006,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E012,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E027,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E029,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E030,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+heaping,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+heaping,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+heaping,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+nonresponse,E004,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+nonresponse,E007,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+nonresponse,E010,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+nonresponse,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E001,4,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E002,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E003,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E004,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E005,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E006,4,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E007,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E009,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E011,3,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E016,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E017,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E018,4,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E019,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E020,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E021,5,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E022,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E023,6,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E024,4,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E025,4,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E026,4,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E028,3,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E029,5,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+outliers,E030,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,301
+duration,E001,16,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E003,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E006,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E012,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E018,18,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E026,11,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E027,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+duration,E029,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+enumerator_risk,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+enumerator_risk,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+enumerator_risk,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+gps,E001,14,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+gps,E018,18,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+gps,E026,24,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+heaping,E001,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+heaping,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+heaping,E026,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+nonresponse,E004,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+nonresponse,E007,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+nonresponse,E010,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+nonresponse,E018,1,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E001,4,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E002,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E003,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E004,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E005,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E006,4,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E007,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E009,2,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E011,3,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E015,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E016,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E017,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E018,4,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E019,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E020,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E021,5,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E022,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E023,6,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E024,4,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E025,4,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E026,4,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E028,3,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E029,5,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+outliers,E030,1,False,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+timestamps,E001,12,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+timestamps,E018,13,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+timestamps,E026,18,True,adaptive-s301-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,301
+benford,E023,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+benford,E026,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+benford,E029,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E002,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E003,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E006,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E008,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E011,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E015,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E021,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E022,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E023,2,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E024,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E027,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+duration,E028,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+enumerator_effects,E026,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+enumerator_risk,E023,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+enumerator_risk,E026,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+near_duplicates,E023,12,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+near_duplicates,E029,2,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+nonresponse,E019,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+nonresponse,E029,1,True,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E001,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E002,4,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E003,3,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E004,7,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E005,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E006,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E007,5,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E008,4,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E009,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E010,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E011,5,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E012,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E013,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E014,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E015,3,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E016,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E017,4,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E018,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E019,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E020,3,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E021,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E022,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E024,5,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E025,1,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E027,4,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E028,7,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+outliers,E030,2,False,adaptive-s302-classic-content_only,rule-based,-,-,content_only,302
+benford,E023,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+benford,E026,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E002,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E003,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E006,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E008,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E011,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E015,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E021,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E022,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E023,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E029,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+enumerator_effects,E023,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+enumerator_effects,E026,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+enumerator_risk,E023,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+enumerator_risk,E026,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+enumerator_risk,E029,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+gps,E029,25,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+heaping,E023,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+heaping,E026,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+heaping,E029,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+near_duplicates,E023,6,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+near_duplicates,E026,2,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+near_duplicates,E029,4,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+nonresponse,E019,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E001,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E002,4,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E003,3,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E004,7,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E005,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E006,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E007,5,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E008,4,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E009,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E010,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E011,5,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E012,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E013,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E014,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E015,3,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E016,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E017,4,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E018,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E019,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E020,3,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E021,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E022,1,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E023,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E024,5,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E025,3,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E026,1,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E027,4,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E028,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E029,3,True,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+outliers,E030,2,False,adaptive-s302-classic-with_paradata,rule-based,-,-,with_paradata,302
+duration,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E007,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E018,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E019,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+heaping,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+heaping,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+heaping,E016,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E001,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E003,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E009,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E011,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E013,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E014,4,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E015,4,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E017,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E018,4,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E019,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E022,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E023,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E024,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E025,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E027,6,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E028,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+outliers,E030,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,302
+duration,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E004,20,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E007,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E008,19,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E016,17,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E018,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E019,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+enumerator_risk,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+enumerator_risk,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+enumerator_risk,E016,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+gps,E004,16,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+gps,E008,13,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+gps,E016,26,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+heaping,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+heaping,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+heaping,E016,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E001,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E003,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E009,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E011,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E013,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E014,4,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E015,4,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E017,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E018,4,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E019,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E022,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E023,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E024,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E025,1,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E027,6,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E028,2,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+outliers,E030,3,False,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+timestamps,E004,19,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+timestamps,E008,9,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+timestamps,E016,23,True,adaptive-s302-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,302
+duration,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E007,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E018,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E019,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+heaping,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+heaping,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+heaping,E016,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E001,3,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E003,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E004,4,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E008,4,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E009,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E011,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E013,3,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E014,4,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E015,4,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E016,2,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E017,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E018,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E019,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E022,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E023,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E024,3,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E025,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E027,5,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E028,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+outliers,E030,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,302
+duration,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E004,19,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E007,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E008,20,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E016,16,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E018,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E019,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+duration,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+enumerator_risk,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+enumerator_risk,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+enumerator_risk,E016,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+gps,E004,17,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+gps,E008,23,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+gps,E016,26,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+heaping,E004,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+heaping,E008,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+heaping,E016,1,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E001,3,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E002,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E003,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E004,4,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E008,4,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E009,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E010,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E011,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E013,3,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E014,4,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E015,4,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E016,2,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E017,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E018,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E019,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E021,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E022,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E023,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E024,3,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E025,1,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E027,5,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E028,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+outliers,E030,2,False,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+timestamps,E004,14,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+timestamps,E008,11,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+timestamps,E016,26,True,adaptive-s302-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,302
+benford,E007,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+benford,E012,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+constraints,E027,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E001,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E002,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E005,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E006,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E013,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E020,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E021,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E022,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E023,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E024,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+duration,E030,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+enumerator_effects,E012,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+enumerator_risk,E012,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+enumerator_risk,E027,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+heaping,E007,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+heaping,E012,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+near_duplicates,E012,11,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+nonresponse,E004,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+nonresponse,E013,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E001,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E002,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E003,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E004,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E005,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E006,3,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E007,2,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E008,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E009,3,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E010,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E011,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E013,5,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E014,3,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E015,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E016,3,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E017,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E018,5,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E019,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E020,5,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E021,4,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E022,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E023,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E024,2,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E025,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E026,3,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E027,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E028,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E029,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+outliers,E030,1,False,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+straightlining,E027,1,True,adaptive-s303-classic-content_only,rule-based,-,-,content_only,303
+benford,E012,1,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+benford,E027,1,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E001,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E002,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E005,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E006,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E009,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E011,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E013,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E014,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E016,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E026,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+enumerator_effects,E027,1,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+enumerator_risk,E012,1,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+enumerator_risk,E027,1,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+gps,E012,11,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+heaping,E007,1,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+near_duplicates,E007,2,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+nonresponse,E009,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+nonresponse,E019,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E001,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E002,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E003,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E004,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E005,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E006,3,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E007,7,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E008,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E010,3,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E011,4,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E013,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E014,7,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E015,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E017,5,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E018,3,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E019,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E020,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E021,3,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E022,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E023,3,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E024,5,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E025,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E026,2,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E028,3,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E029,7,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+outliers,E030,1,False,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+timestamps,E012,23,True,adaptive-s303-classic-with_paradata,rule-based,-,-,with_paradata,303
+duration,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+duration,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+duration,E010,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+duration,E018,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+duration,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+heaping,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+heaping,E014,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+heaping,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+nonresponse,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+nonresponse,E006,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E001,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E004,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E009,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E011,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E012,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E013,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E015,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E016,5,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E017,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E018,3,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E019,5,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E020,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E021,5,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E022,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E023,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E024,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E025,4,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E026,3,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+outliers,E030,3,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-content_only,language model,claude-opus-5-5-cc,S2_careful,content_only,303
+duration,E002,18,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E010,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E014,19,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E018,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E029,16,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+enumerator_risk,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+enumerator_risk,E014,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+enumerator_risk,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+gps,E002,18,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+gps,E014,31,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+gps,E029,13,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+heaping,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+heaping,E014,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+heaping,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+nonresponse,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+nonresponse,E006,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E001,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E004,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E009,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E011,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E012,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E013,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E015,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E016,5,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E017,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E018,3,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E019,5,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E020,2,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E021,5,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E022,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E023,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E024,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E025,4,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E026,3,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+outliers,E030,3,False,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+timestamps,E002,14,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+timestamps,E014,37,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+timestamps,E029,13,True,adaptive-s303-claude-opus-5-5-cc-S2_careful-with_paradata,language model,claude-opus-5-5-cc,S2_careful,with_paradata,303
+duration,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+duration,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+duration,E010,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+duration,E018,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+duration,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+heaping,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+heaping,E014,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+heaping,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+nonresponse,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+nonresponse,E006,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E001,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E002,4,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E004,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E009,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E011,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E012,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E013,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E014,2,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E015,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E016,4,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E017,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E018,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E019,5,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E020,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E021,5,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E022,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E023,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E024,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E025,4,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E026,3,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E029,5,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+outliers,E030,3,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-content_only,language model,claude-opus-5-5-cc,S3_adaptive,content_only,303
+duration,E002,20,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+duration,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+duration,E010,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+duration,E014,21,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+duration,E018,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+duration,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+duration,E029,13,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+enumerator_risk,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+enumerator_risk,E014,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+enumerator_risk,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+gps,E002,18,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+gps,E014,28,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+gps,E029,17,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+heaping,E002,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+heaping,E014,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+heaping,E029,1,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+nonresponse,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+nonresponse,E006,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E001,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E002,4,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E004,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E005,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E008,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E009,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E011,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E012,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E013,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E014,2,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E015,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E016,4,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E017,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E018,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E019,5,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E020,2,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E021,5,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E022,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E023,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E024,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E025,4,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E026,3,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E028,1,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E029,5,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+outliers,E030,3,False,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+timestamps,E002,14,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+timestamps,E014,30,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303
+timestamps,E029,16,True,adaptive-s303-claude-opus-5-5-cc-S3_adaptive-with_paradata,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,303

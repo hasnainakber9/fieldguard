@@ -1,0 +1,19 @@
+fabricator,paradata,rule,fabricators_flagged,recall,recall_95ci,honest_flagged
+Rule-based (FieldGuard generator),content_only,FieldGuard,7/9,0.7777777777777778,0.45-0.94,0/81
+Rule-based (FieldGuard generator),content_only,new signals,8/9,0.8888888888888888,0.56-0.98,1/81
+Rule-based (FieldGuard generator),content_only,either,8/9,0.8888888888888888,0.56-0.98,1/81
+Rule-based (FieldGuard generator),with_paradata,FieldGuard,8/9,0.8888888888888888,0.56-0.98,0/81
+Rule-based (FieldGuard generator),with_paradata,new signals,6/9,0.6666666666666666,0.35-0.88,0/81
+Rule-based (FieldGuard generator),with_paradata,either,9/9,1.0,0.70-1.00,0/81
+claude-opus-5-5-cc / S2_careful,content_only,FieldGuard,0/9,0.0,0.00-0.30,0/81
+claude-opus-5-5-cc / S2_careful,content_only,new signals,9/9,1.0,0.70-1.00,1/81
+claude-opus-5-5-cc / S2_careful,content_only,either,9/9,1.0,0.70-1.00,1/81
+claude-opus-5-5-cc / S2_careful,with_paradata,FieldGuard,9/9,1.0,0.70-1.00,0/81
+claude-opus-5-5-cc / S2_careful,with_paradata,new signals,9/9,1.0,0.70-1.00,1/81
+claude-opus-5-5-cc / S2_careful,with_paradata,either,9/9,1.0,0.70-1.00,1/81
+claude-opus-5-5-cc / S3_adaptive,content_only,FieldGuard,0/9,0.0,0.00-0.30,0/81
+claude-opus-5-5-cc / S3_adaptive,content_only,new signals,1/9,0.1111111111111111,0.02-0.44,1/81
+claude-opus-5-5-cc / S3_adaptive,content_only,either,1/9,0.1111111111111111,0.02-0.44,1/81
+claude-opus-5-5-cc / S3_adaptive,with_paradata,FieldGuard,9/9,1.0,0.70-1.00,0/81
+claude-opus-5-5-cc / S3_adaptive,with_paradata,new signals,1/9,0.1111111111111111,0.02-0.44,1/81
+claude-opus-5-5-cc / S3_adaptive,with_paradata,either,9/9,1.0,0.70-1.00,1/81

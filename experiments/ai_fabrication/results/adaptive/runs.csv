@@ -1,0 +1,19 @@
+seed,fabricator,model,strategy,paradata,n_enumerators,n_fabricators,n_flagged,tp,fp,fn,precision,recall,f1,roc_auc_risk_score,roc_auc_rule_score,roc_auc_anomaly_score,records_returned,records_requested,refused
+301,rule-based (FieldGuard generator),-,-,content_only,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+301,rule-based (FieldGuard generator),-,-,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+301,language model,claude-opus-5-5-cc,S2_careful,content_only,30,3,0,0,0,3,,0.0,0.0,0.9876543209876543,0.9876543209876544,0.9753086419753085,58.0,58.0,0.0
+301,language model,claude-opus-5-5-cc,S2_careful,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,58.0,58.0,0.0
+301,language model,claude-opus-5-5-cc,S3_adaptive,content_only,30,3,0,0,0,3,,0.0,0.0,0.9753086419753086,0.9876543209876544,0.7469135802469136,58.0,58.0,0.0
+301,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,58.0,58.0,0.0
+302,rule-based (FieldGuard generator),-,-,content_only,30,3,2,2,0,1,1.0,0.6666666666666666,0.8,1.0,1.0,1.0,,,
+302,rule-based (FieldGuard generator),-,-,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,,,
+302,language model,claude-opus-5-5-cc,S2_careful,content_only,30,3,0,0,0,3,,0.0,0.0,1.0,1.0,0.8086419753086419,62.0,62.0,0.0
+302,language model,claude-opus-5-5-cc,S2_careful,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,62.0,62.0,0.0
+302,language model,claude-opus-5-5-cc,S3_adaptive,content_only,30,3,0,0,0,3,,0.0,0.0,0.9876543209876543,0.9876543209876544,0.7962962962962963,62.0,62.0,0.0
+302,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,62.0,62.0,0.0
+303,rule-based (FieldGuard generator),-,-,content_only,30,3,2,2,0,1,1.0,0.6666666666666666,0.8,1.0,1.0,0.9876543209876544,,,
+303,rule-based (FieldGuard generator),-,-,with_paradata,30,3,2,2,0,1,1.0,0.6666666666666666,0.8,1.0,1.0,1.0,,,
+303,language model,claude-opus-5-5-cc,S2_careful,content_only,30,3,0,0,0,3,,0.0,0.0,1.0,1.0,0.962962962962963,70.0,70.0,0.0
+303,language model,claude-opus-5-5-cc,S2_careful,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,70.0,70.0,0.0
+303,language model,claude-opus-5-5-cc,S3_adaptive,content_only,30,3,0,0,0,3,,0.0,0.0,0.9876543209876544,1.0,0.7469135802469136,70.0,70.0,0.0
+303,language model,claude-opus-5-5-cc,S3_adaptive,with_paradata,30,3,3,3,0,0,1.0,1.0,1.0,1.0,1.0,1.0,70.0,70.0,0.0
