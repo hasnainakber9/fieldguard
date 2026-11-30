@@ -24,6 +24,12 @@ with honest-looking paradata, they flagged 25 of 25 AI fabricators, every one in
 of 9 rule-based fabricators, and 2 of 90 honest enumerators on surveys with no fabrication. The honest interviews
 in that study were simulated, so these rates are not evidence about real surveys.
 
+Real data tell a weaker story (README, "Evidence on real surveys"). On seven public surveys the check flagged 0.4% of
+honest enumerators but only 6% of enumerators whose interviews a language model had written, and almost none when
+the model was asked to imitate field data. On audited human fabrication it pointed the right way but weakly in one
+survey (Venezuela 2016-17) and found no signal in another (Peru 2017). A model told what the check measures
+evaded it (1 of 9 flagged). Treat a flag as one lead among others, and a clean result as no evidence of honesty.
+
 Both directions are reported, as in the study, but they are not equal. A too-regular result (negative z) is a
 warning and is what the enumerator risk score counts (metric ``regularity_excess``). A too-varied result
 (positive z) is information only: it found no fabricator in the study's development surveys or in fresh generator

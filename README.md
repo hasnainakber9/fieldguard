@@ -189,9 +189,10 @@ Severity is a triage label. The rationale for each check is in its docstring in 
 
 ### Answer regularity
 
-Interviews that were never really conducted, whether invented by hand or written by a chatbot, tend to be *too
+Interviews that were never really conducted, whether invented by hand or written by a chatbot, are sometimes *too
 regular*: ratings within an interview hardly vary, households resemble each other, and every household sits close
-to "typical". `answer_regularity` compares each enumerator with the other enumerators in the same survey on three
+to "typical". How often this holds varies a lot between surveys (see [Evidence on real
+surveys](#evidence-on-real-surveys)). `answer_regularity` compares each enumerator with the other enumerators in the same survey on three
 signals computed from the answers alone (no paradata), so it can still raise leads when timestamps and GPS look
 normal. On real surveys it catches only a minority of AI-written interviews (see [Evidence on real
 surveys](#evidence-on-real-surveys)); treat it as a screen for unusual answer patterns, not an AI detector:
@@ -258,6 +259,21 @@ before scoring.
   the honest flag rate rose from 1.2% to 4.7% (10% in the survey with a rating grid, from honest straight-lining),
   failing the pre-stated limit of 3%. Under either threshold, models given summary statistics or told to imitate
   field data were almost never caught.
+* **Real human fabrication.** Two surveys in which every interview was audited (audio, GPS, photos) and fabricated
+  interviews are marked: the 2016-17 Venezuela and 2017 Peru AmericasBarometer rounds (Castorena, Cohen, Lupu and
+  Zechmeister 2023, Harvard Dataverse doi:10.7910/DVN/LS6M3L, CC0), each scored once under a plan committed first.
+  In Venezuela (81 interviewers, 460 fabricated interviews) the signals pointed the right way but weakly: ranking
+  AUC 0.62 to 0.75, and at threshold 3.5 the check flagged 1 of 21 interviewers who fabricated at least a quarter
+  of their interviews and 0 of 35 honest ones. In Peru (156 interviewers, 127 fabricated interviews) there was no
+  signal: fabricated interviews were no more alike than genuine ones (AUC 0.51 to 0.53); a top-20% regularity
+  ranking chosen on Venezuela caught 2 of 8 heavy fabricators, against 1.6 expected by chance; at threshold 3.5 the
+  check flagged 1 of 8 and 4 of 110 honest interviewers.
+* **A fabricator who knows the check.** In the synthetic study, a model asked to make its records vary like real
+  field data on these three counts was flagged 1 of 9 times on fresh surveys, against 9 of 9 for the same request
+  without that sentence.
+
+Plans, code and results for the last two items are on branch `sprint/ai-fabrication`, under
+`experiments/ai_fabrication/real_data/` and `experiments/ai_fabrication/results/adaptive/`.
 
 The default stays at 3.5: a low-noise source of back-check leads. Paradata checks and back-checks remain the main
 defence against invented interviews; a clean result from this check does not rule them out.
@@ -466,7 +482,8 @@ What was exercised for v0.1.0 (October 2026), beyond the unit tests (all on synt
   surveys. On seven real surveys it rarely flagged honest enumerators (0.4%) but caught only 6% of enumerators whose
   interviews a language model had written, and almost none when the model was asked to imitate real field data
   (see [Evidence on real surveys](#evidence-on-real-surveys)). Lowering the threshold raised honest flags faster
-  than detections. Uneven workloads and honest straight-lining also move its signals. Calibrate it with the steps
+  than detections. On audited human fabrication it was weak in one survey and found nothing in another. Uneven
+  workloads and honest straight-lining also move its signals. Calibrate it with the steps
   above before acting on its flags.
 * **Synthetic results are optimistic.** See the benchmark section.
 * **Small samples.** Enumerator-level statistics (Benford, heaping, ICC, Isolation Forest) are unstable with few
