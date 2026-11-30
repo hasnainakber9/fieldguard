@@ -1,6 +1,6 @@
 # Real-data check 2: Peru 2017 results (null)
 
-Pre-registration: `PREREG_peru.md` (commit 32cdef8, pushed before the signals were computed). Scored once. Full
+Pre-registration: `PREREG_peru.md` (commit 0df50fd, pushed before the signals were computed). Scored once. Full
 output: `results/real_peru/RESULTS_raw.md` and `interviewers.csv` (pseudonymous codes).
 
 ## Headline
