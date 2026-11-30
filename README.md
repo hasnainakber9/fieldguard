@@ -189,10 +189,13 @@ Severity is a triage label. The rationale for each check is in its docstring in 
 
 ### Answer regularity
 
-Interviews that were never really conducted, whether invented by hand or written by a chatbot, tend to be *too
+Interviews that were never really conducted, whether invented by hand or written by a chatbot, are sometimes *too
 regular*: ratings within an interview hardly vary, households resemble each other, and every household sits close
-to "typical". `answer_regularity` compares each enumerator with the other enumerators in the same survey on three
-signals computed from the answers alone (no paradata), so it still works when timestamps and GPS look normal:
+to "typical". How often this holds varies a lot between surveys (see [Evidence on real
+surveys](#evidence-on-real-surveys)). `answer_regularity` compares each enumerator with the other enumerators in the same survey on three
+signals computed from the answers alone (no paradata), so it can still raise leads when timestamps and GPS look
+normal. On real surveys it catches only a minority of AI-written interviews (see [Evidence on real
+surveys](#evidence-on-real-surveys)); treat it as a screen for unusual answer patterns, not an AI detector:
 
 | Signal | What is measured | Message when too regular |
 |---|---|---|
@@ -234,6 +237,46 @@ enumerator's number of interviews grows. On honest generator surveys where every
 enumerator with 100 was flagged as too regular in 3 of 40 surveys and one with 10 in 2 of 40 (and reported as too
 varied in 9 of 40), against 0.2% of enumerators with a typical workload. All of the evidence above comes from
 simulated surveys.
+
+#### Evidence on real surveys
+
+The simulated result did not carry over to real data. The frozen rule (this implementation, threshold 3.5) was run
+on seven public household and individual surveys with enumerator IDs (Harvard Dataverse, CC0: Uganda, India x2,
+Nigeria, Bangladesh, Senegal, Mozambique; 458 enumerators with at least 8 interviews), under a plan committed
+before scoring.
+
+* **Honest data.** 2 of 458 enumerators were flagged as too regular (0.4%, Wilson 0.1% to 1.6%). Both straight-lined
+  the same 15-item rating grid in more than half of their interviews, a genuine back-check lead. The too-varied
+  direction (info only) tracked small workloads.
+* **AI-written interviews.** Most interviews of randomly chosen enumerators (15 to 80 interviews each) were replaced
+  with interviews written by Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5 from the questionnaire alone (no respondent
+  rows in any prompt). The check flagged 23 of 373 such enumerators (6%, Wilson 4% to 9%): 11% when the model was
+  simply asked for interviews, 5% when also given the survey's summary statistics, and 1 of 114 when also told to
+  imitate real field data. Almost all detections came from one survey with a rating grid. FieldGuard's other checks
+  plus this one flagged 41 of 373 (11%).
+* **A lower threshold does not fix it.** A recalibration chose a threshold of 2.5 on four development surveys
+  and tested it once on fresh AI-written interviews in three held-out surveys. Detection rose from 9% to 15%, but
+  the honest flag rate rose from 1.2% to 4.7% (10% in the survey with a rating grid, from honest straight-lining),
+  failing the pre-stated limit of 3%. Under either threshold, models given summary statistics or told to imitate
+  field data were almost never caught.
+* **Real human fabrication.** Two surveys in which every interview was audited (audio, GPS, photos) and fabricated
+  interviews are marked: the 2016-17 Venezuela and 2017 Peru AmericasBarometer rounds (Castorena, Cohen, Lupu and
+  Zechmeister 2023, Harvard Dataverse doi:10.7910/DVN/LS6M3L, CC0), each scored once under a plan committed first.
+  In Venezuela (81 interviewers, 460 fabricated interviews) the signals pointed the right way but weakly: ranking
+  AUC 0.62 to 0.75, and at threshold 3.5 the check flagged 1 of 21 interviewers who fabricated at least a quarter
+  of their interviews and 0 of 35 honest ones. In Peru (156 interviewers, 127 fabricated interviews) there was no
+  signal: fabricated interviews were no more alike than genuine ones (AUC 0.51 to 0.53); a top-20% regularity
+  ranking chosen on Venezuela caught 2 of 8 heavy fabricators, against 1.6 expected by chance; at threshold 3.5 the
+  check flagged 1 of 8 and 4 of 110 honest interviewers.
+* **A fabricator who knows the check.** In the synthetic study, a model asked to make its records vary like real
+  field data on these three counts was flagged 1 of 9 times on fresh surveys, against 9 of 9 for the same request
+  without that sentence.
+
+Plans, code and results for the last two items are on branch `sprint/ai-fabrication`, under
+`experiments/ai_fabrication/real_data/` and `experiments/ai_fabrication/results/adaptive/`.
+
+The default stays at 3.5: a low-noise source of back-check leads. Paradata checks and back-checks remain the main
+defence against invented interviews; a clean result from this check does not rule them out.
 
 ## Enumerator scoring
 
@@ -435,11 +478,13 @@ What was exercised for v0.1.0 (October 2026), beyond the unit tests (all on synt
      a size your supervisors can follow up, and record the values you chose in the project file.
   4. Re-check after changes to the form, the team or the sample, since checks such as Benford, heaping and the
      enumerator-effect ICC depend on the questionnaire and the population.
-* **Answer regularity rests on simulated data.** Its defaults were fixed and tested on synthetic surveys with 30
-  enumerators of about 25 interviews each, and on one language model's fabrications. Real enumerators differ more
-  from each other (areas, workloads, respondent mix), which will raise false flags, and uneven workloads matter
-  most (see [Answer regularity](#answer-regularity)). A fabricator who knows the checks can ask for more varied
-  answers. Calibrate it with the steps above before acting on its flags.
+* **Answer regularity catches few AI-written interviews on real surveys.** Its defaults were fixed on synthetic
+  surveys. On seven real surveys it rarely flagged honest enumerators (0.4%) but caught only 6% of enumerators whose
+  interviews a language model had written, and almost none when the model was asked to imitate real field data
+  (see [Evidence on real surveys](#evidence-on-real-surveys)). Lowering the threshold raised honest flags faster
+  than detections. On audited human fabrication it was weak in one survey and found nothing in another. Uneven
+  workloads and honest straight-lining also move its signals. Calibrate it with the steps
+  above before acting on its flags.
 * **Synthetic results are optimistic.** See the benchmark section.
 * **Small samples.** Enumerator-level statistics (Benford, heaping, ICC, Isolation Forest) are unstable with few
   interviews or enumerators. Check `min_n` and `min_enumerators_for_anomaly` for your design.
