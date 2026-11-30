@@ -25,6 +25,7 @@ from common import (  # noqa: E402
     N_ENUMERATORS,
     TEST_SEEDS,
     payload_path,
+    split_of,
     write_json,
 )
 
@@ -87,7 +88,7 @@ def payloads_for(seed: int) -> list[dict]:
         out.append(
             {
                 "seed": seed,
-                "split": "dev" if seed in DEV_SEEDS else "test",
+                "split": split_of(seed),
                 "enumerator": e,
                 "n_interviews": int(len(own)),
                 "n_records": int(len(picked)),
@@ -102,8 +103,14 @@ def payloads_for(seed: int) -> list[dict]:
 
 
 def main() -> None:
+    import argparse
+
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--seeds", type=int, nargs="*", default=[*DEV_SEEDS, *TEST_SEEDS],
+                    help="seeds to write payloads for (default: the original dev and held-out seeds)")
+    seeds = ap.parse_args().seeds
     n = 0
-    for seed in (*DEV_SEEDS, *TEST_SEEDS):
+    for seed in seeds:
         for p in payloads_for(seed):
             write_json(payload_path(seed, p["enumerator"]), p)
             n += 1

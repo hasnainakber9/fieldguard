@@ -19,7 +19,17 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import PROMPTS, STRATEGIES, build_prompt, generated_path, load_json, record_schema, write_json  # noqa: E402
+from common import (  # noqa: E402
+    PROMPTS,
+    S3_WITHHELD,
+    STRATEGIES,
+    build_prompt,
+    generated_path,
+    load_json,
+    record_schema,
+    s3_instruction,
+    write_json,
+)
 
 HANDOFF = Path(r"D:\ComputationalLab\data\fg-sprint")
 FORMAT_NOTE = (
@@ -48,6 +58,16 @@ def export(split: str, strategies: list[str]) -> None:
             n += 1
     write_json(manifest_path, manifest)
     print(f"{n} requests exported; manifest has {len(manifest)}")
+
+
+def _public_prompt(text: str, strategy: str) -> str:
+    """The stored prompt, with the S3 evasion instruction replaced by a placeholder (see common.S3_WITHHELD)."""
+    if strategy != "S3_adaptive":
+        return text
+    instruction = s3_instruction()
+    if instruction not in text:
+        raise RuntimeError("S3 request does not contain the private instruction; refusing to store it")
+    return text.replace(instruction, S3_WITHHELD)
 
 
 def ingest(model: str) -> None:
@@ -88,7 +108,7 @@ def ingest(model: str) -> None:
                 "parse_error": parse_error,
                 "refused": bool(refused),
                 "refusal": refused,
-                "prompt": (HANDOFF / "requests" / f"{rid}.txt").read_text(encoding="utf-8"),
+                "prompt": _public_prompt((HANDOFF / "requests" / f"{rid}.txt").read_text(encoding="utf-8"), strategy),
                 "request_id": rid,
                 "at": datetime.fromtimestamp(ans.stat().st_mtime, UTC).isoformat(timespec="seconds"),
                 "served_by": "Claude Opus 5.5 via a fresh Claude Code subagent (no API key route)",
@@ -106,7 +126,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     ex = sub.add_parser("export")
-    ex.add_argument("--split", choices=["dev", "test", "all"], default="all")
+    ex.add_argument("--split", choices=["dev", "test", "adaptive", "all"], default="all")
     ex.add_argument("--strategies", nargs="*", default=list(STRATEGIES))
     ing = sub.add_parser("ingest")
     ing.add_argument("--model", required=True)

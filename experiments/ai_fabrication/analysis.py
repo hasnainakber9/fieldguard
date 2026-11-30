@@ -6,7 +6,7 @@
 Counts are small (3 fabricators per survey), so results are reported as counts with Wilson 95% intervals, and the
 ROC-AUC per survey is averaged over surveys.
 """
- 
+
 from __future__ import annotations
 
 import argparse
@@ -145,7 +145,7 @@ def combined_table(cards: pd.DataFrame, signals: list[str], threshold: float, mi
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--split", choices=["dev", "test"], required=True)
+    ap.add_argument("--split", choices=["dev", "test", "adaptive"], required=True)
     ap.add_argument("--threshold", type=float, default=None, help="dev only: threshold to explore")
     args = ap.parse_args()
     d = RESULTS / args.split

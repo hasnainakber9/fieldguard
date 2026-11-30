@@ -27,6 +27,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
+    ADAPTIVE_SEEDS,
     DEV_SEEDS,
     FIELDS,
     GENERATED,
@@ -149,10 +150,10 @@ def ai_conditions() -> list[tuple[str, str]]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--split", choices=["dev", "test"], required=True)
+    ap.add_argument("--split", choices=["dev", "test", "adaptive"], required=True)
     args = ap.parse_args()
     os.environ.setdefault("OMP_NUM_THREADS", "2")
-    seeds = DEV_SEEDS if args.split == "dev" else TEST_SEEDS
+    seeds = {"dev": DEV_SEEDS, "test": TEST_SEEDS, "adaptive": ADAPTIVE_SEEDS}[args.split]
     rows, fired_all, cards = [], [], []
     for seed in seeds:
         base = base_survey(seed)

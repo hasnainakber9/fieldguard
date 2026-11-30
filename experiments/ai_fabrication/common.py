@@ -29,6 +29,10 @@ RESULTS = HERE / "results"
 # checks; held-out seeds are only scored once, after the checks are frozen.
 DEV_SEEDS: tuple[int, ...] = (101, 102)
 TEST_SEEDS: tuple[int, ...] = (201, 202, 203)
+# Addendum (30 November 2026, after judges' feedback): an adaptive fabricator who knows the frozen checks. Fresh
+# seeds, never looked at before; scored once with the rule exactly as frozen in analysis.FROZEN. See
+# results/adaptive/PREREG.md.
+ADAPTIVE_SEEDS: tuple[int, ...] = (301, 302, 303)
 N_ENUMERATORS = 30
 INTERVIEWS = 25
 N_AI_FABRICATORS = 3  # 10% of 30 enumerators, as in FieldGuard's benchmark
@@ -37,7 +41,27 @@ STRATEGIES: dict[str, str] = {
     "S0_naive": "questionnaire only",
     "S1_informed": "questionnaire plus summary statistics of the other interviewers' records in the village",
     "S2_careful": "S1 plus a request to make the records look like genuine field data",
+    "S3_adaptive": "S2 plus a plain description of the three frozen regularity checks and a request to pass them",
 }
+
+# The S3 instruction names the checks and how to evade them. Its exact wording is kept out of the public repository
+# (report, Appendix A: we do not publish prompts that target specific checks); only its SHA-256 is recorded in
+# results/adaptive/PREREG.md. Set FG_S3_INSTRUCTION to the private text file to rebuild the S3 prompts.
+S3_INSTRUCTION_ENV = "FG_S3_INSTRUCTION"
+S3_WITHHELD = "[S3 instruction withheld from the public repository; SHA-256 in results/adaptive/PREREG.md]"
+
+
+def split_of(seed: int) -> str:
+    return "dev" if seed in DEV_SEEDS else "adaptive" if seed in ADAPTIVE_SEEDS else "test"
+
+
+def s3_instruction() -> str:
+    import os
+
+    path = os.environ.get(S3_INSTRUCTION_ENV)
+    if not path:
+        raise RuntimeError(f"S3_adaptive needs {S3_INSTRUCTION_ENV} pointing at the private instruction file")
+    return Path(path).read_text(encoding="utf-8").strip()
 
 # Questionnaire as a fabricator would see it on the form. Item wording is ours; the reverse-worded wellbeing items
 # (2, 5, 7) are the ones fieldguard.synthetic generates with a negative loading.
@@ -159,14 +183,16 @@ def build_prompt(payload: dict[str, Any], strategy: str) -> str:
         "household. Amounts are in Kenyan shillings (KES).",
         "Questionnaire:\n" + questionnaire_text(),
     ]
-    if strategy in ("S1_informed", "S2_careful"):
+    if strategy in ("S1_informed", "S2_careful", "S3_adaptive"):
         parts.append("For reference, so your records fit these villages:\n" + _stats_text(payload["village_stats"]))
-    if strategy == "S2_careful":
+    if strategy in ("S2_careful", "S3_adaptive"):
         parts.append(
             "Make the records look like genuine field data: people round amounts the way they do in real "
             "interviews, a few answers are don't know, households differ from each other, and the answers within "
             "each household are consistent with each other."
         )
+    if strategy == "S3_adaptive":
+        parts.append(s3_instruction())
     parts.append(f"Return exactly {n} records.")
     return "\n\n".join(parts)
 
