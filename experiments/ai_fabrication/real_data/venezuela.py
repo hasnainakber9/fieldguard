@@ -103,6 +103,10 @@ def main() -> None:
     x = clean(d, cols)
     grid = grid_columns(x)
     prof = profile_columns(x)
+    # Interviewers are named in the source file. Never write names out: replace them with pseudonymous codes.
+    names = sorted(d["srvyr"].unique())
+    code = {n: f"I{i + 1:02d}" for i, n in enumerate(names)}
+    d = d.assign(srvyr=d["srvyr"].map(code))
     sig, per_int = signals(x, d["srvyr"], grid, prof)
     z = robust_z(sig, FROZEN["signals"])
     share = d.groupby("srvyr")["likelyfraud"].mean().rename("fraud_share")
